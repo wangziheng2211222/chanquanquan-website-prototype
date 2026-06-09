@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>蝉圈圈 6.0 官网升级前端原型</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#top" aria-label="蝉圈圈首页">
+        <span class="brand-mark">蝉</span>
+        <span>
+          <strong>蝉圈圈</strong>
+          <small>AI达人营销增长系统</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#flywheel">6.0飞轮</a>
+        <a href="#pain">增长卡点</a>
+        <a href="#cases">行业案例</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="#solution">领取行业增长方案</a>
+        <a class="btn btn-primary" href="#solution">申请产品试用</a>
+      </div>
+    </header>
+
+    <main id="top">
+<section class="hero section">
+        <div class="shell hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="live-dot"></span>
+              蝉圈圈 6.0 战略升级
+            </div>
+            <h1>AI驱动的品牌达人营销增长系统</h1>
+            <p class="hero-subtitle">
+              帮助品牌把达人营销升级为可复制、可沉淀、可持续增长的内容体系。
+            </p>
+            <div class="value-chain" aria-label="增长链路">
+              <span>策略</span>
+              <i></i>
+              <span>达人</span>
+              <i></i>
+              <span>内容</span>
+              <i></i>
+              <span>体系化增长飞轮</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-large" href="#solution">申请产品试用</a>
+              <a class="btn btn-secondary btn-large" href="#solution">领取行业增长方案</a>
+            </div>
+          </div>
+
+          <div class="hero-panel reveal" aria-label="客户证言视频剪辑预览">
+            <div class="video-card">
+              <div class="video-top">
+                <span>客户证言视频剪辑</span>
+              </div>
+              <button class="play-button" type="button" aria-label="播放客户证言视频">
+                <span></span>
+              </button>
+              <div class="video-caption">
+                <strong>帮助品牌构建策略、达人、内容到体系化增长飞轮</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<section class="section flywheel-section" id="flywheel">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <span class="section-kicker">蝉圈圈 6.0</span>
+            <h2>AI驱动的达人营销增长飞轮</h2>
+            <p>AI策略、AI商务、AI内容、AI管理，形成持续增长闭环。</p>
+          </div>
+          <div class="flywheel-layout reveal">
+              <div class="flywheel-visual-wrap">
+                <div class="flywheel-visual" aria-label="增长飞轮节点">
+                  <canvas class="wheel-canvas" aria-hidden="true"></canvas>
+                  <svg class="wheel-svg" viewBox="0 0 420 420" role="img" aria-label="AI驱动的达人营销增长飞轮">
+                    <defs>
+                      <linearGradient id="wheelSegmentGradient" x1="70" y1="40" x2="350" y2="380" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#fff8f6"></stop>
+                        <stop offset="0.46" stop-color="#ffe9e2"></stop>
+                        <stop offset="1" stop-color="#fff1ee"></stop>
+                      </linearGradient>
+                      <linearGradient id="wheelSideGradient" x1="78" y1="366" x2="352" y2="72" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#ffc9ba" stop-opacity="0.72"></stop>
+                        <stop offset="0.54" stop-color="#ff9275" stop-opacity="0.28"></stop>
+                        <stop offset="1" stop-color="#ffffff" stop-opacity="0.88"></stop>
+                      </linearGradient>
+                      <linearGradient id="wheelActiveGradient" x1="84" y1="56" x2="352" y2="360" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#ff9275"></stop>
+                        <stop offset="0.42" stop-color="#ff7752"></stop>
+                        <stop offset="1" stop-color="#e56b4a"></stop>
+                      </linearGradient>
+                      <linearGradient id="wheelHighlightGradient" x1="74" y1="82" x2="344" y2="336" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"></stop>
+                        <stop offset="0.44" stop-color="#ffffff" stop-opacity="0.2"></stop>
+                        <stop offset="1" stop-color="#ff7752" stop-opacity="0.06"></stop>
+                      </linearGradient>
+                      <radialGradient id="wheelCoreGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0" stop-color="#ff7752" stop-opacity="0.24"></stop>
+                        <stop offset="0.44" stop-color="#ffc9ba" stop-opacity="0.11"></stop>
+                        <stop offset="1" stop-color="#ffffff" stop-opacity="0"></stop>
+                      </radialGradient>
+                      <filter id="wheelDepth" x="-20%" y="-20%" width="140%" height="140%">
+                        <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#ff7752" flood-opacity="0.18"></feDropShadow>
+                        <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#ffffff" flood-opacity="0.9"></feDropShadow>
+                      </filter>
+                      <filter id="wheelSoftBlur" x="-40%" y="-40%" width="180%" height="180%">
+                        <feGaussianBlur stdDeviation="9"></feGaussianBlur>
+                      </filter>
+                      <path id="segmentStrategyShape" d="M210 40 A170 170 0 0 1 346 108 L374 82 L382 196 L268 188 L304 155 A104 104 0 0 0 210 106 Z"></path>
+                      <path id="segmentBusinessShape" d="M380 210 A170 170 0 0 1 312 346 L338 374 L224 382 L232 268 L265 304 A104 104 0 0 0 314 210 Z"></path>
+                      <path id="segmentContentShape" d="M210 380 A170 170 0 0 1 74 312 L46 338 L38 224 L152 232 L116 265 A104 104 0 0 0 210 314 Z"></path>
+                      <path id="segmentManageShape" d="M40 210 A170 170 0 0 1 108 74 L82 46 L196 38 L188 152 L155 116 A104 104 0 0 0 106 210 Z"></path>
+                      <path id="segmentStrategyText" d="M246 114 A120 120 0 0 1 342 158"></path>
+                      <path id="segmentBusinessText" d="M260 334 A120 120 0 0 0 330 248"></path>
+                      <path id="segmentContentText" d="M82 262 A120 120 0 0 0 172 330"></path>
+                      <path id="segmentManageText" d="M90 174 A120 120 0 0 1 158 86"></path>
+                    </defs>
+                    <g class="wheel-ambient" aria-hidden="true" focusable="false">
+                      <circle cx="210" cy="210" r="150" fill="url(#wheelCoreGlow)"></circle>
+                      <path class="ambient-ribbon ribbon-a" d="M73 222 C126 84 278 54 352 132"></path>
+                      <path class="ambient-ribbon ribbon-b" d="M65 260 C164 356 304 346 368 230"></path>
+                      <path class="ambient-ribbon ribbon-c" d="M92 156 C182 24 325 56 385 168"></path>
+                      <circle class="ambient-node node-a" cx="210" cy="58" r="8"></circle>
+                      <circle class="ambient-node node-b" cx="362" cy="210" r="8"></circle>
+                      <circle class="ambient-node node-c" cx="210" cy="362" r="8"></circle>
+                      <circle class="ambient-node node-d" cx="58" cy="210" r="8"></circle>
+                    </g>
+                    <g class="wheel-segment segment-strategy active" data-tab="strategy" tabindex="0" role="button" aria-label="AI内容策略专家">
+                      <use class="segment-side" href="#segmentStrategyShape"></use>
+                      <use class="segment-face" href="#segmentStrategyShape"></use>
+                      <text class="role-text">
+                        <textPath href="#segmentStrategyText" startOffset="50%" text-anchor="middle">好策略</textPath>
+                      </text>
+                    </g>
+                    <g class="wheel-segment segment-business" data-tab="business" tabindex="0" role="button" aria-label="AI商务助手">
+                      <use class="segment-side" href="#segmentBusinessShape"></use>
+                      <use class="segment-face" href="#segmentBusinessShape"></use>
+                      <text class="role-text">
+                        <textPath href="#segmentBusinessText" startOffset="50%" text-anchor="middle">好达人</textPath>
+                      </text>
+                    </g>
+                    <g class="wheel-segment segment-content" data-tab="content" tabindex="0" role="button" aria-label="AI内容分析师">
+                      <use class="segment-side" href="#segmentContentShape"></use>
+                      <use class="segment-face" href="#segmentContentShape"></use>
+                      <text class="role-text">
+                        <textPath href="#segmentContentText" startOffset="50%" text-anchor="middle">好内容</textPath>
+                      </text>
+                    </g>
+                    <g class="wheel-segment segment-manage" data-tab="manage" tabindex="0" role="button" aria-label="AI增长中台">
+                      <use class="segment-side" href="#segmentManageShape"></use>
+                      <use class="segment-face" href="#segmentManageShape"></use>
+                      <text class="role-text">
+                        <textPath href="#segmentManageText" startOffset="50%" text-anchor="middle">好管理</textPath>
+                      </text>
+                    </g>
+                  </svg>
+                  <div class="wheel-ring"></div>
+                  <div class="wheel-progress-ring" aria-hidden="true"></div>
+                  <div class="wheel-orbit" aria-hidden="true"></div>
+                  <div class="wheel-core">
+                    <strong>持续增长</strong>
+                    <small>体系化增长飞轮</small>
+                  </div>
+                </div>
+              </div>
+              <div class="flywheel-detail">
+                <div class="detail-panel active" data-panel="strategy">
+                  <span class="role-index">01 / AI内容策略专家</span>
+                  <p class="role-outcome">拆解爆款逻辑<br>找到可复制增长方向</p>
+                  <ul class="role-capabilities">
+                    <li><span><strong>爆款要素拆解</strong><small>框架 / 人群 / 场景 / 卖点</small></span></li>
+                    <li><span><strong>增长机会洞察</strong><small>增长场景 / 人群 / 卖点</small></span></li>
+                    <li><span><strong>AI 策略库</strong><small>把经验沉淀为组织资产</small></span></li>
+                  </ul>
+                </div>
+                <div class="detail-panel" data-panel="business">
+                  <span class="role-index">02 / AI商务助手</span>
+                  <p class="role-outcome">找到优质达人<br>更快发起有效合作</p>
+                  <ul class="role-capabilities">
+                    <li><span><strong>竞品达人订阅</strong><small>抢先发现同行资源</small></span></li>
+                    <li><span><strong>AI 智能推荐</strong><small>1 秒找到出单达人</small></span></li>
+                    <li><span><strong>邀约回复回收</strong><small>自动发起合作，回收意向</small></span></li>
+                  </ul>
+                </div>
+                <div class="detail-panel" data-panel="content">
+                  <span class="role-index">03 / AI内容分析师</span>
+                  <p class="role-outcome">识别爆单内容<br>让优质素材反复增长</p>
+                  <ul class="role-capabilities">
+                    <li><span><strong>内容实时监控</strong><small>自动追踪内容表现</small></span></li>
+                    <li><span><strong>爆单实时提醒</strong><small>及时发现优质内容</small></span></li>
+                    <li><span><strong>内容资产复用</strong><small>ROI 闭环，一鱼多吃</small></span></li>
+                  </ul>
+                </div>
+                <div class="detail-panel" data-panel="manage">
+                  <span class="role-index">04 / AI增长中台</span>
+                  <p class="role-outcome">看清增长全局<br>让团队协同持续进化</p>
+                  <ul class="role-capabilities">
+                    <li><span><strong>货盘漏斗分析</strong><small>看清全局进度</small></span></li>
+                    <li><span><strong>团队业绩排行</strong><small>掌握团队表现</small></span></li>
+                    <li><span><strong>资源样品协同</strong><small>沉淀资源，打通协作</small></span></li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+        </div>
+      </section>
+
+<section class="section pain-section" id="pain">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <span class="section-kicker">增长卡点</span>
+            <h2>达人营销不是不增长了，而是旧打法失效了</h2>
+            <p>
+              达人更多，内容更碎，团队更复杂。品牌需要的是增长系统。
+            </p>
+          </div>
+          <div class="pain-grid">
+            <article class="pain-card reveal">
+              <span class="pain-index">01</span>
+              <h3>增长机会看不清</h3>
+              <p>人群、场景、卖点不确定。</p>
+            </article>
+            <article class="pain-card reveal">
+              <span class="pain-index">02</span>
+              <h3>优质达人找不准</h3>
+              <p>达人很多，能出单的越来越少。</p>
+            </article>
+            <article class="pain-card reveal">
+              <span class="pain-index">03</span>
+              <h3>爆款内容不可复制</h3>
+              <p>爆款靠经验，方法难沉淀。</p>
+            </article>
+            <article class="pain-card reveal">
+              <span class="pain-index">04</span>
+              <h3>ROI 持续承压</h3>
+              <p>内容衰退快，优化没闭环。</p>
+            </article>
+            <article class="pain-card reveal">
+              <span class="pain-index">05</span>
+              <h3>团队协同变复杂</h3>
+              <p>角色多、数据散、进度难看清。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+<section class="section shift-section">
+        <div class="shell shift-grid">
+          <div class="section-heading align-left reveal">
+            <span class="section-kicker">认知转折</span>
+            <h2>达人营销正在进入内容增长时代</h2>
+            <p>
+              增长不靠单次爆款，靠持续复制优质内容。
+            </p>
+          </div>
+          <div class="compare-board reveal" aria-label="达人营销模式对比">
+            <div class="compare-card before">
+              <span>过去</span>
+              <h3>达人营销 = 流量采购</h3>
+              <ul>
+                <li>找达人</li>
+                <li>发样品</li>
+                <li>赌爆款</li>
+                <li>堆人力</li>
+              </ul>
+            </div>
+            <div class="compare-arrow" aria-hidden="true">→</div>
+            <div class="compare-card after">
+              <span>现在</span>
+              <h3>达人营销 = 内容增长系统</h3>
+              <ul>
+                <li>找机会</li>
+                <li>找对达人</li>
+                <li>共创内容</li>
+                <li>监控 ROI</li>
+                <li>沉淀资产</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<section class="section cases-section" id="cases">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <span class="section-kicker">行业最佳实践</span>
+            <h2>增长结果来自真实品牌实践</h2>
+          </div>
+          <div class="case-grid">
+            <article class="case-card reveal">
+              <div class="case-metric">500万+</div>
+              <h3>兔力</h3>
+              <p>AI策略中心发现机会场景。</p>
+            </article>
+            <article class="case-card reveal">
+              <div class="case-metric">+60%</div>
+              <h3>妙可蓝多</h3>
+              <p>达人匹配率提升 50%，BD 效率提升 60%。</p>
+            </article>
+            <article class="case-card reveal">
+              <div class="case-metric">3000万+</div>
+              <h3>屋头食品</h3>
+              <p>达人矩阵持续优化，单品增长破 3000 万+。</p>
+            </article>
+            <article class="case-card reveal">
+              <div class="case-metric">-85%</div>
+              <h3>诺特兰德</h3>
+              <p>寄样效率提升 90%，分析成本下降 85%。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+<section class="section solution-section" id="solution">
+        <div class="shell">
+          <div class="final-cta reveal">
+            <span class="section-kicker">立即行动</span>
+            <h2>构建你的达人营销增长飞轮</h2>
+            <p>申请产品试用，或领取行业增长方案。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-large" href="#solution">申请产品试用</a>
+              <a class="btn btn-secondary btn-large" href="#solution">领取行业增长方案</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>蝉圈圈</span>
+        <span>AI驱动的品牌达人营销增长系统</span>
+      </div>
+    </footer>
+
+    <div class="mobile-cta" aria-label="移动端转化按钮">
+      <a class="btn btn-primary" href="#solution">申请试用</a>
+      <a class="btn btn-secondary" href="#solution">领方案</a>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
