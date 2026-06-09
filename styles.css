@@ -646,6 +646,33 @@ button {
   color: var(--text-secondary);
 }
 
+.pain-points {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pain-points li {
+  position: relative;
+  padding-left: 12px;
+}
+
+.pain-points li::before {
+  position: absolute;
+  top: 0.68em;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--primary);
+  content: "";
+}
+
 .pain-card strong {
   display: block;
   margin-top: 18px;
